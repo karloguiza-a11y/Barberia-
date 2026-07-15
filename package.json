@@ -1,51 +1,26 @@
-import type { Metadata } from "next";
-import { Bebas_Neue, Poppins, Inter } from "next/font/google";
-import "./globals.css";
-
-const bebas = Bebas_Neue({
-  subsets: ["latin"],
-  weight: "400",
-  variable: "--font-bebas",
-  display: "swap",
-});
-
-const poppins = Poppins({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-poppins",
-  display: "swap",
-});
-
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-inter",
-  display: "swap",
-});
-
-export const metadata: Metadata = {
-  title: "BARRIO 23 — Barbería Premium",
-  description:
-    "Cortes de autor en el corazón de la ciudad. Reserva tu cita en BARRIO 23: barbería premium de estilo urbano.",
-  metadataBase: new URL("https://example.com"),
-  openGraph: {
-    title: "BARRIO 23 — Barbería Premium",
-    description: "Cortes de autor. Reserva tu cita online.",
-    type: "website",
+{
+  "name": "barberia-landing",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
   },
-};
-
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
-  return (
-    <html lang="es">
-      <body
-        className={`${bebas.variable} ${poppins.variable} ${inter.variable} font-body bg-ink text-bone antialiased`}
-      >
-        {children}
-      </body>
-    </html>
-  );
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "framer-motion": "^11.3.19"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@types/node": "^20.14.15",
+    "tailwindcss": "^3.4.9",
+    "postcss": "^8.4.41",
+    "autoprefixer": "^10.4.20"
+  }
 }
